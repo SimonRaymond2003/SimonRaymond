@@ -26,7 +26,7 @@ p {
 
 ## Publications, Working Papers and Research in Progress
 
-- **Accepted, JSE**: *Fourth Downs Decoded: A Selection-Bias-Corrected Study of Player Impact on Fourth Down Conversions in the NFL* [PDF](Fourth Downs Decoded.pdf)
+- **JSE**: *Fourth Downs Decoded: A Selection-Bias-Adjusted Study of Player Impact on Fourth Down Conversions in the NFL* [Here](https://journals.sagepub.com/doi/10.1177/15270025261490907)
 
 - **Working Paper**: *Mixed Opinions, Positive Returns: Explaining Nike Stock Returns Using LLM-Based Sentiment Analysis of Athlete Media Coverage* [PDF](Raymond-21220958-FinalProject.pdf)
 
