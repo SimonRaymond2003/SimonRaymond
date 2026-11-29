@@ -1,64 +1,68 @@
 ---
+pagetitle: "Simon Raymond | Economics PhD Student, McGill University"
+description: "Simon Raymond, PhD student in Economics at McGill University. Research in labour economics, sports economics, and machine learning for causal inference."
 output: 
- html_document:
-   theme: readable
-   highlight: tango
+  html_document:
+    theme: readable
+    highlight: tango
+    includes:
+      in_header: header.html
 ---
 
 <style>
 .main-container {
- max-width: 1200px !important;
- margin-left: auto;
- margin-right: auto;
- padding: 1em;
+  max-width: 1200px !important;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1em;
 }
 .content-layout {
- display: flex;
- flex-direction: column;
- align-items: center;
- margin-top: 2em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2em;
 }
 .profile-img {
- width: 400px;
- height: 400px;
- object-fit: cover;
- border-radius: 8px;
- margin: 0 auto 2em auto;
- display: block;
- border: 3px solid #ddd;
- box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 0 auto 2em auto;
+  display: block;
+  border: 3px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 .sidebar {
- width: 100%;
- max-width: 800px;
- text-align: center;
- margin-bottom: 2em;
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+  margin-bottom: 2em;
 }
 .content-section {
- width: 100%;
- max-width: 800px;
- text-align: left;
+  width: 100%;
+  max-width: 800px;
+  text-align: left;
 }
 </style>
 
-### Simon Raymond - MA in Economics Student
+# Simon Raymond - PhD Student in Economics, McGill University
 
 <div class="content-layout">
 <div class="sidebar">
-<img src="Photo.jpg" alt="Simon Raymond" class="profile-img">
+<img src="Photo.jpg" alt="Simon Raymond, PhD student in Economics at McGill University" class="profile-img">
 <div class="contact-info">
 **Location**: Montreal, Quebec  
-**Email**: simon.raymond@mail.mcgill.ca
+**Email**: simon.raymond@mail.mcgill.ca  
 **GitHub**: [SimonRaymond2003](https://github.com/SimonRaymond2003)
 </div>
 </div>
 <div class="content-section">
 
-### About Myself
+## About Myself
 
-I am a PhD student in Economics at McGill University. My research interests include both labour and sports economics. I am especially accustomed to incorporating machine learning techniques to support my causal research. I have also preformed research on short-term rental markets and the economic impacts of the art industry in Canada. I have completed my MA in Economics at the University of Waterloo and my Undergraduate degree in Honors Economics at Saint Mary's University in Halifax, NS.
+I am a PhD student in Economics at McGill University. My research interests include labour and sports economics, and I use machine learning techniques to support my causal research. I have also performed research on short-term rental markets and the economic impacts of the art industry in Canada. I completed my MA in Economics at the University of Waterloo and my undergraduate degree in Honours Economics at Saint Mary's University in Halifax, NS.
 
-*For any more information on my work please reach out to me via email*
+*For more information on my work, please reach out to me via email.*
 
 </div>
 </div>
